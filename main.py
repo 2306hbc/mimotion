@@ -41,7 +41,9 @@ def get_int_value_default(_config: dict, _key, default):
 def get_min_max_by_time(hour=None, minute=None):
     min_step = get_int_value_default(config, 'MIN_STEP', 18000)
     max_step = get_int_value_default(config, 'MAX_STEP', 25000)
-    return int(min_step), int(max_step)
+    # return int(min_step), int(max_step)
+    return 14000, int(max_step)
+
 
 
 # 虚拟ip地址
